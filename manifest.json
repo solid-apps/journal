@@ -1,0 +1,13 @@
+{
+  "name": "Journal",
+  "short_name": "Journal",
+  "description": "Micro-journal for your Solid pod — dated entries in /private/journal/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#1a1a2e",
+  "background_color": "#0f0f1a",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
